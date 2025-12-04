@@ -2,7 +2,7 @@
 
 A fun and engaging YouTube video player application that rewards users with hilarious GIFs after watching videos. Built with React, TypeScript, and Vite for a smooth and modern user experience.
 
-## ✨ Features
+## Features
 
 - **YouTube Video Integration**: Seamlessly play YouTube videos by entering URLs
 - **Reward System**: Get funny professional GIFs as rewards for watching videos
@@ -12,7 +12,7 @@ A fun and engaging YouTube video player application that rewards users with hila
 - **Toast Notifications**: Real-time feedback for user actions
 - **Navigation**: Easy routing between video player and reward pages
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -24,7 +24,7 @@ A fun and engaging YouTube video player application that rewards users with hila
 1. Clone the repository:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Nayab-Iftikhar/Video_Player.git
 cd Video_Player
 ```
 
@@ -40,7 +40,7 @@ npm install
 npm run dev
 ```
 
-4. Open your browser and navigate to `http://localhost:5173`
+4. Open browser and navigate to `http://localhost:5173`
 
 ## 📱 Usage
 
