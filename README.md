@@ -1,5 +1,4 @@
-# Tern Rewards 🎉
-
+#  Youtube Video Player
 A fun and engaging YouTube video player application that rewards users with hilarious GIFs after watching videos. Built with React, TypeScript, and Vite for a smooth and modern user experience.
 
 ## Features
